@@ -197,6 +197,11 @@
   table.gd-price td.feat-cell{background:#fff5f5}
   table.gd-price td.feat-cell .now{color:var(--red)}
 
+  /* 표 아래 주 1회 안내 박스 */
+  .gd-weekly-note{margin:16px auto 0;max-width:640px;display:flex;align-items:center;justify-content:center;gap:9px;background:#fff4e5;border:2px solid #f5a623;border-radius:12px;padding:14px 18px;font-size:16px;font-weight:700;color:#7a4a00;text-align:center;line-height:1.5;word-break:keep-all}
+  .gd-weekly-note b{color:var(--red);font-weight:900}
+  @media(max-width:520px){.gd-weekly-note{font-size:17.6px !important;padding:12px 14px !important}}
+
   /* 하단 3박스 (어떻게 선택?) */
   .gd-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .gd-feat{border:1.5px solid #e9e9ee;border-radius:16px;padding:26px 22px;text-align:center;display:flex;flex-direction:column}
@@ -300,6 +305,11 @@
   .gd-policy-body ul li{position:relative;padding:3px 0 3px 16px}
   .gd-policy-body ul li::before{content:"•";position:absolute;left:2px;color:var(--red);font-weight:900}
   .gd-policy-body .warn{color:var(--red);font-weight:600}
+  .gd-valid-table{width:100%;border-collapse:collapse;margin-top:8px;background:#fff;font-size:13px}
+  .gd-valid-table th,.gd-valid-table td{border:1px solid #e2e3e7;padding:7px 6px;text-align:center}
+  .gd-valid-table th{background:#1f2d4e;color:#fff;font-weight:700}
+  .gd-valid-table td.v{color:var(--red);font-weight:800}
+  @media(max-width:520px){.gd-valid-table{font-size:15px !important}}
 
   .gd-final-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding:36px 38px 50px}
 
@@ -790,7 +800,7 @@
   <div class="gd-block">
     <div class="gd-sec-title">상세 수업료 안내</div>
     <p class="gd-price-note">모든 수업은 <strong>원어민·한국인 선생님 1:1</strong>로 진행됩니다.</p>
-    <p class="gd-price-note">수업 시간(50·80분)과 횟수(12·24회)를 <span class="hl">자유롭게 조합</span>할 수 있습니다.</p>
+    <p class="gd-price-note">수업 시간(70·90분)과 횟수(12·24·36회)를 <span class="hl">자유롭게 조합</span>할 수 있습니다.</p>
 
     <div class="gd-scroll-hint">👉 오른쪽으로 손가락을 터치하여 표 전체를 볼 수 있습니다.</div>
     <div class="gd-price-wrap" style="margin-top:18px">
@@ -798,27 +808,29 @@
         <thead>
           <tr>
             <th>구분 / 수업시간</th>
-            <th>12회<br><span class="off"><span class="pct">23%</span></span></th>
-            <th>24회<br><span class="off"><span class="pct">24%</span></span></th>
-            <th class="feat-col">48회<br><span class="off"><span class="pct">27%</span></span></th>
+            <th>12회<br><span class="off"><span class="pct">8%</span></span></th>
+            <th>24회+교재 1권 증정<br><span class="off"><span class="pct">10%</span></span></th>
+            <th class="feat-col">36회+교재 1권 증정<br><span class="off"><span class="pct">13%</span></span></th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">60분</span></td>
-            <td class="pcell"><span class="was">₩720,000</span><span class="now">₩557,000</span></td>
-            <td class="pcell"><span class="was">₩1,440,000</span><span class="now">₩1,090,000</span></td>
-            <td class="pcell feat-cell"><span class="was">₩2,880,000</span><span class="now">₩2,102,000</span></td>
+            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">70분</span></td>
+            <td class="pcell"><span class="was">₩792,000</span><span class="now">₩729,000</span></td>
+            <td class="pcell"><span class="was">₩1,580,000</span><span class="now">₩1,422,000</span></td>
+            <td class="pcell feat-cell"><span class="was">₩2,376,000</span><span class="now">₩2,058,000</span></td>
           </tr>
           <tr>
-            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">80분</span></td>
-            <td class="pcell"><span class="was">₩960,000</span><span class="now">₩735,000</span></td>
-            <td class="pcell"><span class="was">₩1,920,000</span><span class="now">₩1,497,000</span></td>
-            <td class="pcell feat-cell"><span class="was">₩3,840,000</span><span class="now">₩2,803,000</span></td>
+            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">90분</span></td>
+            <td class="pcell"><span class="was">₩1,020,000</span><span class="now">₩939,000</span></td>
+            <td class="pcell"><span class="was">₩2,040,000</span><span class="now">₩1,836,000</span></td>
+            <td class="pcell feat-cell"><span class="was">₩3,060,000</span><span class="now">₩2,650,000</span></td>
           </tr>
         </tbody>
       </table>
     </div>
+
+    <div class="gd-weekly-note">⚠️ <span><b>주 1회 수업</b>을 원하시는 분은 <b>90분 수업</b>만 가능합니다.</span></div>
 
     <div class="gd-trial-wrap">
       <a class="gd-trial-btn" href="#" onclick="tpOpen();return false;">
@@ -832,9 +844,28 @@
   <details class="gd-policy">
     <summary><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg> 수업 변경·결석·보강·취소·환불 규정 확인하기 <span class="ar">▼</span></summary>
     <div class="gd-policy-body">
+      <p><strong>📌 수업 변경·취소 시 보강 기준</strong></p>
+      <ul>
+        <li><strong>72시간보다 전에 변경:</strong> 100% 보강 또는 수업 기간 연장을 해드립니다.</li>
+        <li><strong>72시간 이내에 변경 (당일 제외):</strong> 50% 보강해 드립니다. 이 경우 50% 수업에 대한 보강은 협의 후 다른 정규 수업 뒤에 붙여서 이어서 진행됩니다.</li>
+        <li class="warn"><strong>당일(0시부터) 취소 또는 무단 결석:</strong> 보강이 어렵습니다. 출석이 어려울 가능성이 있으면 꼭 미리 알려주세요~!</li>
+        <li><strong>개인 사정으로 인한 휴강:</strong> 개인적인 사정으로 수업을 중간에 쉬실 경우, 휴강은 <strong>최대 4주까지만</strong> 가능합니다.</li>
+        <li><strong>수강 유효기간:</strong> 휴강 등으로 수업이 미뤄지는 경우, 수강은 원래 수강 예정 기간의 <strong>최대 2배까지만</strong> 유효합니다. 유효기간이 지나면 남은 수업은 자동 소멸됩니다.</li>
+      </ul>
+      <div class="ex">(예시) 주 2회 수업 기준 수강 유효기간
+        <table class="gd-valid-table">
+          <thead><tr><th>수업 횟수</th><th>원래 수강 예정 기간</th><th>수강 유효기간 (2배)</th></tr></thead>
+          <tbody>
+            <tr><td>12회</td><td>6주</td><td class="v">12주</td></tr>
+            <tr><td>24회+교재</td><td>12주</td><td class="v">24주</td></tr>
+            <tr><td>36회+교재</td><td>18주</td><td class="v">36주</td></tr>
+          </tbody>
+        </table>
+        · 주 1회 수업은 원래 수강 예정 기간이 2배가 되므로, 유효기간도 그만큼 길어집니다.
+      </div>
       <p>1:1 수업의 날짜 및 시간 변경은 <strong>수업 시작 72시간 전</strong>까지 가능합니다.</p>
       <p>수업 시작 <strong>72시간 이내</strong>에 변경을 요청하는 경우, 해당 수업 시간의 <strong>50%만 보강</strong>됩니다. 나머지 50%는 급작스러운 변경에 따른 패널티로 처리됩니다.</p>
-      <div class="ex">(예시) 50분 수업의 경우,<br>· 수업 시작 72시간 이내에 변경 요청 시 나중에 25분만 보강됩니다.<br>· 수업 시작 전 72시간보다 더 남은 상태에서 변경 또는 보류 요청 시 나중에 100% 보강됩니다.</div>
+      <div class="ex">(예시) 70분 수업의 경우,<br>· 수업 시작 72시간 이내에 변경 요청 시 나중에 35분만 보강됩니다.<br>· 수업 시작 전 72시간보다 더 남은 상태에서 변경 또는 보류 요청 시 나중에 100% 보강됩니다.</div>
       <p>보강은 기본적으로 다음 수업 뒤에 보강분을 붙여 수업 시간을 연장하는 방식으로 진행합니다.</p>
       <p>개인 일정상 다음 수업 뒤에 보강을 붙이기 어려운 경우, 아래 두 기간 중 더 짧은 기간 안에 상호 협의하여 보강을 진행해야 합니다.</p>
       <ul>
@@ -842,7 +873,7 @@
         <li>변경 요청일로부터 최대 4주 이내</li>
       </ul>
       <p>해당 기간 안에 보강이 이루어지지 않으면 보강분은 소멸됩니다.</p>
-      <p class="warn">단, 수업 시작 1시간 이내 취소 또는 무단 결석의 경우에는 보강이 제공되지 않으며, 해당 수업은 수강한 것으로 처리됩니다.</p>
+      <p class="warn">단, 수업 당일 취소 또는 무단 결석의 경우에는 보강이 제공되지 않으며, 해당 수업은 수강한 것으로 처리됩니다. (수업 당일은 해당 날짜 0시부터 적용됩니다.)</p>
       <p>횟수 패키지 할인은 등록한 횟수를 모두 수강하는 조건으로 제공됩니다. 중도 환불 시에는 할인 혜택이 취소되며, 이미 수강했거나 수강한 것으로 처리되는 수업은 할인 전 정상 수강료 기준으로 계산됩니다.</p>
     </div>
   </details>

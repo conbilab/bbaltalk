@@ -546,6 +546,8 @@
   .gd-ny-banner b{color:#ffe066;font-weight:900}
   .gd-ny-banner .ny-ic{font-size:20px}
   @media(max-width:520px){.gd-ny-banner{font-size:20.8px !important;padding:10px 20px !important;margin-top:22px !important}.gd-ny-banner .ny-ic{font-size:18px !important}}
+  table.gd-price .pcell .cell-pct{display:block;font-size:12px;font-weight:800;color:var(--red);margin-bottom:3px}
+  @media(max-width:520px){table.gd-price .pcell .cell-pct{font-size:12px !important}}
 </style>
 <style id="tp-style">
 .tp-overlay{position:fixed;inset:0;background:rgba(20,28,45,.55);display:none;align-items:center;justify-content:center;z-index:2000;padding:18px}
@@ -806,7 +808,7 @@
   <div class="gd-block">
     <div class="gd-sec-title">상세 수업료 안내</div>
     <p class="gd-price-note">모든 수업은 <strong>원어민·한국인 선생님 1:1</strong>로 진행됩니다.</p>
-    <p class="gd-price-note">수업 시간(70·90분)과 횟수(12·24·36회)를 <span class="hl">자유롭게 조합</span>할 수 있습니다.</p>
+    <p class="gd-price-note">수업 시간(60·80분)과 횟수(12·24·36회)를 <span class="hl">자유롭게 조합</span>할 수 있습니다.</p>
 
     <div class="gd-ny-banner"><span class="ny-ic">🎉</span><span class="ny-tx"><b>2027년</b> 새해맞이 할인</span><span class="ny-ic">🎉</span></div>
     <div class="gd-scroll-hint">👉 오른쪽으로 손가락을 터치하여 표 전체를 볼 수 있습니다.</div>
@@ -815,29 +817,28 @@
         <thead>
           <tr>
             <th>구분 / 수업시간</th>
-            <th>12회<br><span class="off"><span class="pct">17%</span></span></th>
-            <th>24회+교재 1권 증정<br><span class="off"><span class="pct">20%</span></span></th>
-            <th class="feat-col">36회+교재 1권 증정<br><span class="off"><span class="pct">22%</span></span></th>
+            <th>12회<br><span class="off"><span class="pct">18~20%</span></span></th>
+            <th>24회+교재 1권 증정<br><span class="off"><span class="pct">21~23%</span></span></th>
+            <th class="feat-col">36회+교재 1권 증정<br><span class="off"><span class="pct">23~25%</span></span></th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">70분</span></td>
-            <td class="pcell"><span class="was">₩792,000</span><span class="now">₩659,000</span></td>
-            <td class="pcell"><span class="was">₩1,580,000</span><span class="now">₩1,267,000</span></td>
-            <td class="pcell feat-cell"><span class="was">₩2,376,000</span><span class="now">₩1,858,000</span></td>
+            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">60분</span></td>
+            <td class="pcell"><span class="cell-pct">18% 할인</span><span class="was">₩720,000</span><span class="now">₩594,000</span></td>
+            <td class="pcell"><span class="cell-pct">21% 할인</span><span class="was">₩1,440,000</span><span class="now">₩1,135,000</span></td>
+            <td class="pcell feat-cell"><span class="cell-pct">23% 할인</span><span class="was">₩2,160,000</span><span class="now">₩1,663,000</span></td>
           </tr>
           <tr>
-            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">90분</span></td>
-            <td class="pcell"><span class="was">₩1,020,000</span><span class="now">₩849,000</span></td>
-            <td class="pcell"><span class="was">₩2,040,000</span><span class="now">₩1,636,000</span></td>
-            <td class="pcell feat-cell"><span class="was">₩3,060,000</span><span class="now">₩2,393,000</span></td>
+            <td class="ch"><span class="cn">1:1<br>온라인</span><span class="cdur" style="display:block;font-size:15px;font-weight:900;margin-top:6px">80분</span></td>
+            <td class="pcell"><span class="cell-pct">20% 할인</span><span class="was">₩960,000</span><span class="now">₩768,000</span></td>
+            <td class="pcell"><span class="cell-pct">23% 할인</span><span class="was">₩1,920,000</span><span class="now">₩1,478,000</span></td>
+            <td class="pcell feat-cell"><span class="cell-pct">25% 할인</span><span class="was">₩2,880,000</span><span class="now">₩2,160,000</span></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="gd-weekly-note">⚠️ <span><b>주 1회 수업</b>을 원하시는 분은 <b>90분 수업</b>만 가능합니다.</span></div>
 
     <div class="gd-trial-wrap">
       <a class="gd-trial-btn" href="#" onclick="tpOpen();return false;">
@@ -872,7 +873,7 @@
       </div>
       <p>1:1 수업의 날짜 및 시간 변경은 <strong>수업 시작 72시간 전</strong>까지 가능합니다.</p>
       <p>수업 시작 <strong>72시간 이내</strong>에 변경을 요청하는 경우, 해당 수업 시간의 <strong>50%만 보강</strong>됩니다. 나머지 50%는 급작스러운 변경에 따른 패널티로 처리됩니다.</p>
-      <div class="ex">(예시) 70분 수업의 경우,<br>· 수업 시작 72시간 이내에 변경 요청 시 나중에 35분만 보강됩니다.<br>· 수업 시작 전 72시간보다 더 남은 상태에서 변경 또는 보류 요청 시 나중에 100% 보강됩니다.</div>
+      <div class="ex">(예시) 60분 수업의 경우,<br>· 수업 시작 72시간 이내에 변경 요청 시 나중에 30분만 보강됩니다.<br>· 수업 시작 전 72시간보다 더 남은 상태에서 변경 또는 보류 요청 시 나중에 100% 보강됩니다.</div>
       <p>보강은 기본적으로 다음 수업 뒤에 보강분을 붙여 수업 시간을 연장하는 방식으로 진행합니다.</p>
       <p>개인 일정상 다음 수업 뒤에 보강을 붙이기 어려운 경우, 아래 두 기간 중 더 짧은 기간 안에 상호 협의하여 보강을 진행해야 합니다.</p>
       <ul>
